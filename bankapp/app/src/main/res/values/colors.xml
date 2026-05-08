@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pure_white">#FFFFFFFF</color>
+
+    <!-- Apple-style Minimal Palette -->
+    <color name="apple_background">#F5F5F7</color>
+    <color name="apple_card">#FFFFFF</color>
+    <color name="apple_text_primary">#1D1D1F</color>
+    <color name="apple_text_secondary">#86868B</color>
+    <color name="apple_blue">#0071E3</color>
+    <color name="apple_green">#34C759</color>
+    <color name="apple_grey_light">#E8E8ED</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="dark_background">#000000</color>
+    <color name="dark_card">#1C1C1E</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#8E8E93</color>
+    <color name="dark_grey_light">#2C2C2E</color>
+
+    <!-- Premium Card Colors -->
+    <color name="premium_card_bg">#1D1D1F</color>
+    <color name="premium_card_accent">#DAA520</color> <!-- Goldenrod -->
+    <color name="premium_card_text">#FFFFFF</color>
+
+    <color name="user">#9575CD</color>
+    <color name="user2">#B39DDB</color>
+    <color name="user3">#D1C4E9</color>
+    <color name="user4">#EDE7F6</color>
+    <color name="genel">#7e48e5</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <!--colors for profile-->
+    <color name="profilePrimaryDark">#FF3B30</color>
+    <color name="profileAccentColor">#F7F7F7</color>
+    <color name="whiteTextColor">#fff</color>
+    <color name="profileBackground">#fff</color>
+    <color name="blackTextColor">#000</color>
+    <color name="profileEditTextColor">#707070</color>
+</resources>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/apple_background">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="@color/white">
+
+        <ImageButton
+            android:id="@+id/btn_back_request"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/back_to_home_button" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Request Money"
+            android:fontFamily="sans-serif-bold"
+            android:textSize="20sp"
+            android:textColor="@color/apple_text_primary" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Info text -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Who do you want to request money from?"
+                android:textColor="@color/apple_text_secondary"
+                android:textSize="14sp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Payer UPI ID -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Their UPI ID"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/apple_text_primary"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/apple_grey_light"
+                app:strokeWidth="1dp">
+                <EditText
+                    android:id="@+id/edt_payer_upi_id"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:hint="example@izbank"
+                    android:textSize="16sp"
+                    android:inputType="textEmailAddress"
+                    android:background="@null"
+                    android:textColor="@color/apple_text_primary"
+                    android:textColorHint="@color/apple_text_secondary" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Amount -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Amount (₹)"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/apple_text_primary"
+                android:textSize="14sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/apple_grey_light"
+                app:strokeWidth="1dp">
+                <EditText
+                    android:id="@+id/edt_request_amount"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:hint="0"
+                    android:textSize="22sp"
+                    android:fontFamily="sans-serif-bold"
+                    android:inputType="number"
+                    android:background="@null"
+                    android:textColor="@color/apple_text_primary"
+                    android:textColorHint="@color/apple_text_secondary" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Note (optional) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Note (Optional)"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/apple_text_primary"
+                android:textSize="14sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/apple_grey_light"
+                app:strokeWidth="1dp">
+                <EditText
+                    android:id="@+id/edt_request_note"
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="16dp"
+                    android:hint="What is this for? (e.g. dinner, rent...)"
+                    android:textSize="14sp"
+                    android:inputType="text"
+                    android:background="@null"
+                    android:gravity="top"
+                    android:textColor="@color/apple_text_primary"
+                    android:textColorHint="@color/apple_text_secondary" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Send button -->
+            <Button
+                android:id="@+id/btn_send_request"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="32dp"
+                android:text="Send Request"
+                android:fontFamily="sans-serif-bold"
+                android:textSize="16sp"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/apple_blue"
+                style="@style/Widget.MaterialComponents.Button" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="24dp"
+    app:cardBackgroundColor="@color/apple_card"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Account Details"
+            android:textColor="@color/apple_text_primary"
+            android:textSize="20sp"
+            android:fontFamily="sans-serif-black"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Account Type -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Account Type"
+            android:textColor="@color/apple_text_secondary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/detail_account_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current Account"
+            android:textColor="@color/apple_blue"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Account Number Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Account Number"
+                    android:textColor="@color/apple_text_secondary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/detail_account_number"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3049536610"
+                    android:textColor="@color/apple_text_primary"
+                    android:textSize="18sp"
+                    android:fontFamily="sans-serif-medium"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/btn_copy_acc_no"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_copy_apple"
+                android:padding="4dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                app:tint="@color/apple_blue" />
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="16dp" />
+
+        <!-- UPI ID Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="UPI ID"
+                    android:textColor="@color/apple_text_secondary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/detail_upi_id"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1402.6610@izbank"
+                    android:textColor="@color/apple_blue"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-medium"/>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/btn_copy_upi_id"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_copy_apple"
+                android:padding="4dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                app:tint="@color/apple_blue" />
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="16dp" />
+
+        <!-- Balance -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current Balance"
+            android:textColor="@color/apple_text_secondary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/detail_balance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹5400"
+            android:textColor="@color/apple_text_primary"
+            android:textSize="28sp"
+            android:fontFamily="sans-serif-black"/>
+
+        <TextView
+            android:id="@+id/detail_min_balance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Min Balance: ₹1000"
+            android:textColor="@color/apple_text_secondary"
+            android:textSize="12sp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Set UPI PIN Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_set_pin"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Set UPI PIN"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            app:cornerRadius="12dp"
+            app:backgroundTint="@android:color/transparent"
+            app:strokeColor="@color/apple_blue"
+            app:strokeWidth="1dp"
+            android:textColor="@color/apple_blue"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Close Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_close_details"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Close"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:fontFamily="sans-serif-black"
+            app:cornerRadius="12dp"
+            app:backgroundTint="@color/apple_blue" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
