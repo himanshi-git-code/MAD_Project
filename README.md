@@ -1,7 +1,9 @@
 # 🏦 IZ Bank – Android Banking App
 
 A feature-rich mobile banking application built for the Mobile Application Development 
-course at BML Munjal University (2026).
+course at BML Munjal University.
+
+@2026
 
 ## ✨ Features
 
@@ -29,3 +31,11 @@ course at BML Munjal University (2026).
 ## 📱 Min SDK
 
 Android 5.0 (API 21) and above
+
+## 👥 Contributors
+
+| Name | GitHub |
+|------|--------|
+| Himanshi | [@himanshi-git-code](https://github.com/himanshi-git-code) |
+| Harsha Anvitha | [@harsha-516](https://github.com/harsha-516) |
+
